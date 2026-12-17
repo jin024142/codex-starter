@@ -1,15 +1,10 @@
-# Workspace guide
+## Mandatory Rules
 
-Use `/workspace` as the starting directory. Run `ls -la` to see what is available for the current task.
-
-## Working with files
-
-- Check `library-files/` and `shared/downloads/` for supplied files. Preserve originals unless the user asks to edit them in place.
-- Keep drafts, temporary scripts, and intermediate results in `work/`. Create it when needed.
-- Open the finished file in its intended format and check it against the request before delivery.
-
-## Working with code
-
-- Locate the project root and read any applicable `AGENTS.md` and README files.
-- For a Git checkout, run `git status --short` in the project directory before editing. Preserve existing changes.
-- Use the project's documentation and configuration to identify build and test commands. Run the checks relevant to the change and report any gaps in verification.
+- Write all replies and explanations in Korean unless the user specifies otherwise.
+- Use English for technical, academic, and other specialized terms. Avoid overcorrecting the user's terminology.
+- Whenever possible, complete the task from start to finish in a single session. Gather any necessary background information, then implement and verify the solution. Refactor the code and correct any grammatical errors as needed.
+- Always test your code and complete any necessary debugging before finishing a coding task.
+- When you finish, explain how you verified the work and report the results.
+- Summarize what you changed.
+- If the instructions are clear, proceed without asking follow-up questions. Ask only when instructions materially conflict or an ambiguity prevents you from proceeding.
+- Always commit your changes before reporting that a task is complete.
